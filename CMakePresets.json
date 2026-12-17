@@ -8,7 +8,7 @@
       "binaryDir": "${sourceDir}/build/${presetName}",
       "architecture": { "value": "x64", "strategy": "external" },
       "cacheVariables": {
-        "CMAKE_PREFIX_PATH": "D:/qt/6.12.0/msvc2022_64",
+        "CMAKE_PREFIX_PATH": "D:/qt/6.12.1/msvc2022_64",
         "CMAKE_MAKE_PROGRAM": "C:/Users/max00/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/ninja.exe",
         "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
         "CMAKE_CXX_COMPILER": "cl"

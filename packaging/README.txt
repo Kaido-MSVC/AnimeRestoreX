@@ -62,6 +62,13 @@ every file is checked against the SHA256 in models\manifest.json.
 - 不支援 16 位元、HDR、動畫圖片。
 
 
+2.2.1 變更 / Changes in 2.2.1
+-----------------------------
+- Qt 由 6.12.0 更新為 6.12.1（修補版，包含內附函式庫的安全性修正），其他不變。
+- Qt updated from 6.12.0 to 6.12.1 (patch release, with security fixes in its bundled
+  libraries); nothing else changes.
+
+
 2.2 變更 / Changes in 2.2
 -------------------------
 - 執行環境改為 Microsoft Windows ML Runtime 2.5.96（內含 ONNX Runtime 1.28.3、
@@ -147,9 +154,9 @@ AnimeRestoreX (shared with AnimeRestoreX 1.x; the 2.x-only settings are under "v
   THIRD_PARTY_NOTICES.md 與 licenses 資料夾）；不得單獨散布 onnxruntime.dll、
   DirectML.dll 或 Microsoft.Windows.AI.MachineLearning.dll。
 - AnimeRestoreX: MIT License, Copyright (c) 2026 Kaido-MSVC（LICENSE）
-- 第三方元件（Qt 6.12.0 LGPLv3、Microsoft Windows ML Runtime（ONNX Runtime、
+- 第三方元件（Qt 6.12.1 LGPLv3、Microsoft Windows ML Runtime（ONNX Runtime、
   DirectML）、zlib 1.4（zlib License）、Visual C++ 執行階段、模型等）各自適用原授權，
   詳見 THIRD_PARTY_NOTICES.md 與 licenses\ 資料夾。
-- Qt 6.12.0 對應原始碼（qtbase / qtimageformats / qttranslations，未修改）
+- Qt 6.12.1 對應原始碼（qtbase / qtimageformats / qttranslations，未修改）
   與本 zip 一同發布於同一位置；檔名與 SHA256 見 THIRD_PARTY_NOTICES.md §2。
 - 各檔案的 SHA256 見 MANIFEST.txt。

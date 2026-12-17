@@ -1,4 +1,4 @@
-# Downloads the official Qt 6.12.0 source archives of the modules shipped with
+# Downloads the official Qt 6.12.1 source archives of the modules shipped with
 # AnimeRestoreX (qtbase, qtimageformats, qttranslations; unmodified) and checks
 # them against download.qt.io's md5sums.txt. These archives are published next
 # to the release zip to satisfy LGPLv3 / GPLv3 section 6 (Corresponding Source).
@@ -9,13 +9,13 @@ $ProgressPreference = 'SilentlyContinue'
 
 $Root = Split-Path -Parent $PSScriptRoot
 $Dest = Join-Path $Root 'third_party\_download\qt-src'
-$Base = 'https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/'
+$Base = 'https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/'
 
-# SHA256 recorded on 2026-11-01 after the md5 check passed.
+# SHA256 recorded on 2026-12-17 after the md5 check passed.
 $Expected = [ordered]@{
-    'qtbase-everywhere-src-6.12.0.zip'         = '0529901575c413e34ded504eeda177c4a6dfd0dff1e39ed52c811dc5204b43c7'
-    'qtimageformats-everywhere-src-6.12.0.zip' = '664de2ba60a1e74105da844c061688ff5e6f8f046d5dd98e2d6b6ad3c553b4ca'
-    'qttranslations-everywhere-src-6.12.0.zip' = '286f0ca3ad669bc2d6fec0e209a797a08049d037c7a167e60eb3b4a640405aa5'
+    'qtbase-everywhere-src-6.12.1.zip'         = 'b6e3d1eeff882e75cd81b95bf73af33a1209e4f829bc3e3d4b15d938e39bf2af'
+    'qtimageformats-everywhere-src-6.12.1.zip' = '8f61ad3ba4e4f849d98ed76033db67078b49fcbe8ac10af0e81c9357777c698a'
+    'qttranslations-everywhere-src-6.12.1.zip' = 'de90ad5524c10a05690d43824e325f8dcd5aedcec84196d68ee4a4912f95e5f3'
 }
 
 New-Item -ItemType Directory -Force $Dest | Out-Null

@@ -7,7 +7,7 @@ $ErrorActionPreference = 'Stop'
 
 $Root   = Split-Path -Parent $PSScriptRoot
 $VsRoot = 'C:\Program Files\Microsoft Visual Studio\18\Community'
-$Qt     = 'D:\qt\6.12.0\msvc2022_64'
+$Qt     = 'D:\qt\6.12.1\msvc2022_64'
 $Ninja  = 'C:\Users\max00\AppData\Local\Microsoft\WinGet\Packages\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe\ninja.exe'
 $CMake  = 'C:\Program Files\CMake\bin\cmake.exe'
 $Build  = Join-Path $Root 'build\icongen'

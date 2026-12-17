@@ -18,6 +18,7 @@ AnimeRestoreX 是為動畫風格插畫設計的 Windows x64 桌面工具。它�
   - **執行環境改為 Microsoft Windows ML Runtime 2.5.96**（內含 ONNX Runtime 1.28.3、DirectML 1.15.4），處理結果與 2.1 相同。**第一次啟動時會顯示 Microsoft 的授權條款**，同意後才能使用，不同意（或按 Esc、關閉視窗）程式就會結束；之後可在「說明 → 關於 → 授權條款」再看一次。
   - **安全性修正**：開啟刻意做壞的圖片時，不再因為檔案裡宣稱的超大中繼資料而用掉大量記憶體（內嵌的色彩描述檔最多讀 32 MB，超過就略過，圖片照常處理）；開啟「保留 EXIF」時，若原圖的縮圖無法確實移除，就不寫入 EXIF，避免把原圖縮圖帶進輸出檔。
   - 新增第三方元件 zlib 1.4（只用來解壓 PNG 內嵌的色彩描述檔），授權見 `licenses/zlib/LICENSE`。
+- 2.2.1 變更：Qt 由 6.12.0 更新為 6.12.1（修補版，包含內附函式庫的安全性修正），其他不變。
 
 各版本與下載請見 [Releases](https://github.com/Kaido-MSVC/AnimeRestoreX/releases)。實測平台與硬體列於下方[系統需求](#system-requirements-v22)，模型與第三方元件的散布注意事項見[發行封裝說明](#release-package)。
 
@@ -60,6 +61,8 @@ Qt 6.12 Widgets.
     larger ones are skipped and the image is processed as usual); with "Keep EXIF", the EXIF
     is left out when the original's thumbnail cannot be removed for certain.
   - New third-party component: zlib 1.4 (only to decompress embedded PNG colour profiles).
+- 2.2.1: Qt updated from 6.12.0 to 6.12.1 (patch release, with security fixes in its bundled
+  libraries); nothing else changes.
 - Light and dark theme that follows the Windows setting.
 - User interface in 繁體中文, 日本語 and English; high-DPI aware.
 
@@ -148,7 +151,7 @@ re-extracted and compared file by file. While `models/manifest.json` says the mo
 licence is `UNRESOLVED`, a package with models is written to
 `tools/winml-probe/_work/p5/` with `-INTERNAL` in its name, never to `dist/`.
 
-Publish together: the zip, the three Qt 6.12.0 source archives copied next to it
+Publish together: the zip, the three Qt 6.12.1 source archives copied next to it
 (LGPLv3 corresponding source), and `SHA256SUMS-<package name>.txt`.
 License texts: `LICENSE` (MIT, Kaido-MSVC), `THIRD_PARTY_NOTICES.md.in`, `licenses/`
 (regenerate with `tools/collect-licenses.ps1`). The build writes
@@ -168,7 +171,7 @@ UI languages: 繁體中文, 日本語, English (source). Translations live in
 
 ## Build
 
-Requirements: Qt 6.12.0 msvc2022_64 at `D:\qt\6.12.0\msvc2022_64`,
+Requirements: Qt 6.12.1 msvc2022_64 at `D:\qt\6.12.1\msvc2022_64`,
 Visual Studio 2026 with MSVC 14.52 (C++23), CMake, Ninja (paths in `CMakePresets.json`).
 
 ```powershell

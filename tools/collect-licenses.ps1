@@ -1,6 +1,6 @@
 # Collects the original third-party license texts into licenses/.
 # Upstream files are downloaded from pinned commits (byte-for-byte); Qt files are
-# copied out of the official Qt 6.12.0 source archives (fetch-qt-sources.ps1).
+# copied out of the official Qt 6.12.1 source archives (fetch-qt-sources.ps1).
 # Re-running produces the same tree; the result is committed to git.
 #   -Flavor windowsml (default since v2.2): runtime texts from the Windows ML package (WindowsML/)
 #   -Flavor upstream : runtime texts from the upstream ORT / DirectML packages (ONNXRuntime/, DirectML/)
@@ -105,7 +105,7 @@ New-Item -ItemType Directory -Force (Join-Path $Out 'zlib') | Out-Null
 Copy-Item $zlibLicense (Join-Path $Out 'zlib\LICENSE') -Force
 Write-Host '  zlib LICENSE'
 
-# ---- Qt 6.12.0 (LGPLv3) and third-party code built into the shipped Qt binaries
+# ---- Qt 6.12.1 (LGPLv3) and third-party code built into the shipped Qt binaries
 $qtLicenseFiles = @(
     @{ zip = 'qtbase'; entry = 'LICENSES/LGPL-3.0-only.txt'; dest = 'Qt\LGPL-3.0-only.txt' }
     @{ zip = 'qtbase'; entry = 'LICENSES/GPL-3.0-only.txt';  dest = 'Qt\GPL-3.0-only.txt' }
@@ -131,11 +131,11 @@ $qtSkipIds = @('qeventdispatcher_cf')
 
 $index = New-Object System.Collections.Generic.List[object]
 foreach ($module in 'qtbase', 'qtimageformats') {
-    $zipPath = Join-Path $QtSrc "$module-everywhere-src-6.12.0.zip"
+    $zipPath = Join-Path $QtSrc "$module-everywhere-src-6.12.1.zip"
     if (-not (Test-Path $zipPath)) { throw "Missing $zipPath; run tools/fetch-qt-sources.ps1" }
     $zip = [IO.Compression.ZipFile]::OpenRead($zipPath)
     try {
-        $prefix = "$module-everywhere-src-6.12.0/"
+        $prefix = "$module-everywhere-src-6.12.1/"
         $byName = @{}
         foreach ($e in $zip.Entries) { $byName[$e.FullName] = $e }
 

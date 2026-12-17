@@ -6,8 +6,8 @@ Files are unmodified copies; they were collected by `tools/collect-licenses.ps1`
 
 | Folder | Component | Source of the text |
 |---|---|---|
-| `Qt/LGPL-3.0-only.txt`, `Qt/GPL-3.0-only.txt` | Qt 6.12.0 | `qtbase-everywhere-src-6.12.0.zip` → `LICENSES/` |
-| `Qt/third_party/<Id>/` | Third-party code inside the shipped Qt binaries | Qt 6.12.0 source archives, files named in each `qt_attribution.json`; `index.json` lists them |
+| `Qt/LGPL-3.0-only.txt`, `Qt/GPL-3.0-only.txt` | Qt 6.12.1 | `qtbase-everywhere-src-6.12.1.zip` → `LICENSES/` |
+| `Qt/third_party/<Id>/` | Third-party code inside the shipped Qt binaries | Qt 6.12.1 source archives, files named in each `qt_attribution.json`; `index.json` lists them |
 | `WindowsML/license.txt` | Microsoft Software License Terms, Microsoft Windows ML Runtime 2.5.96 (`onnxruntime.dll` ONNX Runtime 1.28.3, `DirectML.dll` 1.15.4, `Microsoft.Windows.AI.MachineLearning.dll`); also shown for the first-run consent | NuGet `Microsoft.Windows.AI.MachineLearning` 2.5.96, `license.txt` (hashes of both files: `tools/collect-licenses.ps1`) |
 | `WindowsML/ThirdPartyNotices.txt` | Third-party notices of the Windows ML Runtime | same package, `ThirdPartyNotices.txt` |
 

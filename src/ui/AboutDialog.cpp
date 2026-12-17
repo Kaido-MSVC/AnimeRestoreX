@@ -169,7 +169,7 @@ void AboutDialog::retranslate()
                         .arg(tr("Model files: %1, exported from nunif %2; source: %3")
                                  .arg(src.release, src.commit, src.url)
                                  .toHtmlEscaped());
-    html += item(QStringLiteral("Qt 6.12 (The Qt Company)"),
+    html += item(QStringLiteral("Qt %1 (The Qt Company)").arg(QString::fromLatin1(qVersion())),
                  tr("User interface and image reading and writing (GNU LGPL v3)."));
     html += QStringLiteral("</ul><p>%1</p>").arg(
         tr("All license terms and third-party notices are listed under Licenses and Notices.").toHtmlEscaped());

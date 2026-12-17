@@ -11,13 +11,13 @@ AnimeRestoreX 自有程式碼採 MIT 授權（見 `LICENSE`，Copyright (c) 2026
 
 | 路徑 | 元件 | 版本 | 授權 | 來源 |
 |---|---|---|---|---|
-| `AnimeRestoreX.exe` | AnimeRestoreX | @PROJECT_VERSION@ | MIT | 以本專案原始碼建置（MSVC 14.52.37025、Qt 6.12.0） |
+| `AnimeRestoreX.exe` | AnimeRestoreX | @PROJECT_VERSION@ | MIT | 以本專案原始碼建置（MSVC 14.52.37025、Qt 6.12.1） |
 | （靜態連結於 `AnimeRestoreX.exe`） | zlib（只有解壓縮部分） | 1.4 | Zlib（見 §7） | 官方原始碼 `zlib-1.4.tar.gz`，未修改 |
-| `Qt6Core.dll`、`Qt6Gui.dll`、`Qt6Widgets.dll` | Qt | 6.12.0 | LGPL-3.0-only | Qt 官方 6.12.0 `msvc2022_64` 二進位檔，未修改（見 §2） |
-| `platforms/qwindows.dll` | Qt Windows 平台外掛 | 6.12.0 | LGPL-3.0-only | 同上 |
-| `imageformats/qjpeg.dll` | Qt JPEG 外掛（內含 libjpeg-turbo） | 6.12.0 | LGPL-3.0-only；libjpeg-turbo：IJG AND BSD-3-Clause | 同上 |
-| `imageformats/qwebp.dll` | Qt WebP 外掛（內含 libwebp 1.6.0） | 6.12.0 | LGPL-3.0-only；libwebp：BSD-3-Clause | 同上 |
-| `translations/qt_zh_TW.qm`、`translations/qt_ja.qm` | Qt 內建字串翻譯 | 6.12.0 | LGPL-3.0-only | windeployqt 由 Qt 6.12.0 的 `qtbase_zh_TW.qm`／`qtbase_ja.qm` 合併產生（qttranslations） |
+| `Qt6Core.dll`、`Qt6Gui.dll`、`Qt6Widgets.dll` | Qt | 6.12.1 | LGPL-3.0-only | Qt 官方 6.12.1 `msvc2022_64` 二進位檔，未修改（見 §2） |
+| `platforms/qwindows.dll` | Qt Windows 平台外掛 | 6.12.1 | LGPL-3.0-only | 同上 |
+| `imageformats/qjpeg.dll` | Qt JPEG 外掛（內含 libjpeg-turbo） | 6.12.1 | LGPL-3.0-only；libjpeg-turbo：IJG AND BSD-3-Clause | 同上 |
+| `imageformats/qwebp.dll` | Qt WebP 外掛（內含 libwebp 1.6.0） | 6.12.1 | LGPL-3.0-only；libwebp：BSD-3-Clause | 同上 |
+| `translations/qt_zh_TW.qm`、`translations/qt_ja.qm` | Qt 內建字串翻譯 | 6.12.1 | LGPL-3.0-only | windeployqt 由 Qt 6.12.1 的 `qtbase_zh_TW.qm`／`qtbase_ja.qm` 合併產生（qttranslations） |
 | `onnxruntime.dll` | ONNX Runtime（Windows ML Runtime 內附） | 1.28.3 | Microsoft Software License Terms – Microsoft Windows ML Runtime（見 §3） | NuGet `Microsoft.Windows.AI.MachineLearning` 2.5.96 `runtimes/win-x64/native/`，未修改 |
 | `DirectML.dll` | DirectML（Windows ML Runtime 內附） | 1.15.4 | 同上 | 同上 |
 | `Microsoft.Windows.AI.MachineLearning.dll` | Windows ML Runtime | 2.5.96 | 同上 | 同上（本程式不呼叫它，見 §3） |
@@ -31,22 +31,22 @@ AnimeRestoreX 自有程式碼採 MIT 授權（見 `LICENSE`，Copyright (c) 2026
 
 不散布、由系統提供：Universal CRT（`api-ms-win-crt-*`）、Direct3D 12（`d3d12.dll`）、DXGI（`dxgi.dll`）、ICU（`icuuc.dll`）、DirectWrite 等 Windows 元件。
 
-## 2. Qt 6.12.0（LGPLv3）
+## 2. Qt 6.12.1（LGPLv3）
 
-- 使用模組：Qt Core、Qt GUI、Qt Widgets（qtbase）、Qt Image Formats 的 WebP 外掛（qtimageformats）、Qt 翻譯（qttranslations）。全部為 The Qt Company 發布的官方 6.12.0 二進位檔，**未修改**（`Qt6Core.dll` 未經 windeployqt patch，雜湊與官方安裝檔相同）。
+- 使用模組：Qt Core、Qt GUI、Qt Widgets（qtbase）、Qt Image Formats 的 WebP 外掛（qtimageformats）、Qt 翻譯（qttranslations）。全部為 The Qt Company 發布的官方 6.12.1 二進位檔，**未修改**（`Qt6Core.dll` 未經 windeployqt patch，雜湊與官方安裝檔相同）。
 - 版權：Copyright (C) The Qt Company Ltd. and other contributors.
 - 授權：GNU Lesser General Public License v3（`licenses/Qt/LGPL-3.0-only.txt`）。LGPLv3 以 GNU GPL v3 為基礎，所以一併附上 GPLv3 全文（`licenses/Qt/GPL-3.0-only.txt`）。附上 GPLv3 文本不代表本程式含有 GPL-only 的 Qt 模組。
 - **對應原始碼**：與本發行 zip 一同發布於同一位置，為官方原始碼封存，未修改：
 
   | 檔案 | SHA256 |
   |---|---|
-  | `qtbase-everywhere-src-6.12.0.zip` | `0529901575c413e34ded504eeda177c4a6dfd0dff1e39ed52c811dc5204b43c7` |
-  | `qtimageformats-everywhere-src-6.12.0.zip` | `664de2ba60a1e74105da844c061688ff5e6f8f046d5dd98e2d6b6ad3c553b4ca` |
-  | `qttranslations-everywhere-src-6.12.0.zip` | `286f0ca3ad669bc2d6fec0e209a797a08049d037c7a167e60eb3b4a640405aa5` |
+  | `qtbase-everywhere-src-6.12.1.zip` | `b6e3d1eeff882e75cd81b95bf73af33a1209e4f829bc3e3d4b15d938e39bf2af` |
+  | `qtimageformats-everywhere-src-6.12.1.zip` | `8f61ad3ba4e4f849d98ed76033db67078b49fcbe8ac10af0e81c9357777c698a` |
+  | `qttranslations-everywhere-src-6.12.1.zip` | `de90ad5524c10a05690d43824e325f8dcd5aedcec84196d68ee4a4912f95e5f3` |
 
-  原始出處：<https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/>（已依該處 `md5sums.txt` 驗證）。
+  原始出處：<https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/>（已依該處 `md5sums.txt` 驗證）。
 - **替換 Qt**：AnimeRestoreX 以動態連結使用 Qt。使用者可以用相容的 Qt 6.12.x（MSVC 2022 x64）建置，取代本資料夾中的 `Qt6*.dll` 與 `platforms/`、`imageformats/` 內的外掛後執行。本程式不限制為此目的而進行的修改或為除錯所需的逆向工程。AnimeRestoreX 自身原始碼另以 MIT 授權提供。
-- Qt 內含的第三方程式碼：下表列出編入上述 Qt 二進位檔的元件（依 Qt 6.12.0 原始碼中的 `qt_attribution.json` 整理；採保守列舉）。授權原文在 `licenses/Qt/third_party/<Id>/`，完整清單見同資料夾的 `index.json`。
+- Qt 內含的第三方程式碼：下表列出編入上述 Qt 二進位檔的元件（依 Qt 6.12.1 原始碼中的 `qt_attribution.json` 整理；採保守列舉）。授權原文在 `licenses/Qt/third_party/<Id>/`，完整清單見同資料夾的 `index.json`。
 
   | Id | 元件 | 版本 | 授權 |
   |---|---|---|---|
@@ -56,30 +56,30 @@ AnimeRestoreX 自有程式碼採 MIT 授權（見 `LICENSE`，Copyright (c) 2026
   | doubleconversion | double-conversion | 3.4.0 | BSD-3-Clause |
   | easing | Easing Equations by Robert Penner | — | BSD-3-Clause |
   | emoji-segmenter | Emoji Segmenter | 0.4.0 | Apache-2.0 |
-  | freetype（含 -bdf、-pcf、-zlib） | FreeType 2 | 2.14.3 | FTL OR GPL-2.0-only（Qt 依 FTL 使用）；子元件 MIT／Zlib |
+  | freetype（含 -bdf、-pcf、-zlib） | FreeType 2 | 2.15.0 | FTL OR GPL-2.0-only（Qt 依 FTL 使用）；子元件 MIT／Zlib |
   | grayraster | Anti-aliasing rasterizer from FreeType 2 | — | FTL OR GPL-2.0-only（依 FTL） |
-  | harfbuzz-ng | HarfBuzz | 14.5.0 | MIT |
+  | harfbuzz-ng | HarfBuzz | 15.1.0 | MIT |
   | icc-srgb-color-profile | sRGB color profile | — | ICC License |
-  | libjpeg | libjpeg-turbo（qjpeg） | 3.2.0 | IJG AND BSD-3-Clause |
-  | libpng | libpng | 1.6.58 | Libpng AND libpng-2.0 |
+  | libjpeg | libjpeg-turbo（qjpeg） | 3.2.1 | IJG AND BSD-3-Clause |
+  | libpng | libpng | 1.6.59 | Libpng AND libpng-2.0 |
   | libwebp | libwebp（qwebp） | 1.6.0 | BSD-3-Clause（另附 PATENTS） |
   | md4、md5、siphash、tlexpected、sha3_keccak | 雜湊與工具程式碼 | — | CC0-1.0 |
-  | md4c | MD4C | 0.5.3 | MIT |
+  | md4c | MD4C | 0.6.0 | MIT |
   | opengl-headers、opengl-es2-headers | Khronos OpenGL 標頭 | — | MIT |
-  | pcre2、pcre2-sljit | PCRE2 | 10.48 | BSD-3-Clause（含 PCRE2 例外）、BSD-2-Clause |
+  | pcre2、pcre2-sljit | PCRE2 | 10.49 | BSD-3-Clause（含 PCRE2 例外）、BSD-2-Clause |
   | rfc6234 | SHA-384/SHA-512 | — | BSD-3-Clause |
   | rhi-miniengine-d3d12-mipmap | D3D12 mipmap generator | 0aa79bad | MIT |
   | sha1 | SHA-1 | — | Public Domain |
   | sha3_endian | brg_endian | 1.0.0 | BSD-2-Clause |
   | smooth-scaling-algorithm | Smooth Scaling Algorithm | — | BSD-2-Clause AND Imlib2 |
   | tika-mimetypes | Apache Tika MimeType Definitions | c2972478 | Apache-2.0 |
-  | tinycbor | TinyCBOR | 7.0 | MIT |
+  | tinycbor | TinyCBOR | 7.1 | MIT |
   | unicode-character-database、unicode-cldr | Unicode UCD／CLDR | 36／v48.2 | Unicode-3.0 |
   | vulkan-xml-spec | Vulkan API Registry | 1.4.308 | Apache-2.0 OR MIT |
   | vulkanmemoryallocator | Vulkan Memory Allocator | 3.3.0 | MIT |
   | wintab | Wintab API | — | LicenseRef-Lcs-Telegraphics |
-  | xserverhelper、xsvg | X Server helper、XSVG | — | X11 AND HPND、HPND-sell-variant |
-  | zlib | zlib | 1.3.2 | Zlib |
+  | xserverhelper、xsvg | X Server helper、XSVG | —／0.2.1 | X11 AND HPND、HPND-sell-variant |
+  | zlib | zlib | 1.4 | Zlib |
 
 ## 3. Microsoft Windows ML Runtime 2.5.96（ONNX Runtime 1.28.3、DirectML 1.15.4）
 
